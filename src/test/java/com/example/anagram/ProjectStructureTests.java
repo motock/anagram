@@ -78,12 +78,12 @@ class ProjectStructureTests {
     }
 
     @Test
-    @DisplayName("pom.xml sets <java.version>21</java.version>")
-    void pomSetsJavaVersionTo21() throws Exception {
+    @DisplayName("pom.xml sets <java.version>25</java.version>")
+    void pomSetsJavaVersionTo25() throws Exception {
         Element project = pomDocument().getDocumentElement();
         Element properties = child(project, "properties");
         assertNotNull(properties, "pom.xml must declare a <properties> section");
-        assertEquals("21", text(properties, "java.version"), "<properties><java.version> must be 21");
+        assertEquals("25", text(properties, "java.version"), "<properties><java.version> must be 25");
     }
 
     @Test
