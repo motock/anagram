@@ -39,7 +39,7 @@ Request body:
 Response body:
 
 ```json
-{ "anagrams": ["enlist", "silent", "tinsel"] }
+{ "anagrams": ["enlist", "inlets", "silent", "tinsel"] }
 ```
 
 Validation errors and missing routes return an error body of the shape
